@@ -1,10 +1,5 @@
 [
  {
-  "id": "1556754603243077692",
-  "title": "Creators Gallery Project",
-  "reason": "no .mrc/.txt file posted by the author"
- },
- {
   "id": "1200535726090092636",
   "title": "Infinite Void",
   "reason": "no usable track file (Infinite_void.mrc: mrc: unexpected trailing records)"
@@ -33,6 +28,11 @@
   "id": "1146187718683017217",
   "title": "My largest track file",
   "reason": "no usable track file (MT1.mrc: mrc: unexpected trailing records)"
+ },
+ {
+  "id": "1556754603243077692",
+  "title": "Creators Gallery Project",
+  "reason": "no .mrc/.txt file posted by the author"
  },
  {
   "id": "1145008918595121302",
